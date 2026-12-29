@@ -1,0 +1,37 @@
+Équipements Héritage by Strez / Heirlooms - v1.1 Alpha
+Addon pour Conquest of Azeroth, royaume Rexxar (client 3.3.5a)
+
+Version Alpha : signalez les erreurs et les prix faux à addons.coa.strez@gmail.com
+Alpha version: please report bugs and wrong prices to addons.coa.strez@gmail.com
+
+=== FRANCAIS ===
+
+Installation : le dossier doit s'appeler exactement "HeritageCoA" et se trouver ici :
+  ...\Interface\AddOns\HeritageCoA\HeritageCoA.toc
+Relancez le jeu, cochez "Équipements Héritage by Strez" dans la liste des addons, puis tapez /heritage.
+
+La fenêtre liste les objets d'héritage et indique pour chacun :
+  - Sur le perso (vert) : équipé, dans les sacs ou à la banque ;
+  - Sur le compte (jaune) : dans la collection cosmétique, un clic le livre dans vos sacs ;
+  - Autre perso (orange) : vu sur un autre personnage mais absent de la collection, à envoyer par courrier ;
+  - un prix (rouge) : manquant. "coffre" veut dire que l'objet se trouve dans un coffre de Tiraxis.
+Survolez un objet pour voir ses statistiques et tous ses points de vente. Un prix en vert = vous avez de quoi payer.
+"Tout livrer" livre les objets affichés qui manquent au personnage : filtrez d'abord par emplacement ou armure.
+
+Le royaume demande d'avoir atteint le niveau 60 une fois pour acheter et utiliser les héritages.
+Prix relevés dans les données publiques du serveur le 28/12/2026 ; ceux de la collection sont lus en direct.
+
+Commandes : /heritage (ou /heirloom), puis info, scan, lang fr|en|de|es|ru|it|pt|auto, minimap, debug.
+Contact : addons.coa.strez@gmail.com
+Page de l'addon : https://github.com/rfstrez-star/Heirlooms-CoA-By-Strez
+Nos autres addons CoA : https://github.com/rfstrez-star?tab=repositories
+
+=== ENGLISH ===
+
+Install: the folder must be named exactly "HeritageCoA" and sit in Interface\AddOns.
+Restart the game, enable the addon, then type /heirloom.
+Green = on this character, yellow = in the account's Vanity collection (click to deliver),
+orange = on another character only (mail it), red price = missing.
+Hover an item for its stats and every place that sells it.
+Prices come from the server's public data (2026-12-28); Vanity collection prices are read live.
+Contact: addons.coa.strez@gmail.com

@@ -1,0 +1,23 @@
+## Interface: 30300
+## Title: Équipements Héritage by |cff35d0a5Strez|r |cffff9933Alpha|r |cffa0a0a0(MAJ du 29/12/2026)|r
+## Notes: Liste les objets d'héritage de CoA, ceux que vous possédez, où acheter les autres, et les livre en un clic. Commande : /heritage
+## Notes-enUS: Lists every CoA heirloom, the ones you own, where to buy the others, and delivers them in one click. Command: /heirloom
+## Notes-deDE: Zeigt alle Erbstücke in CoA, Euren Besitz und die Händler, mit Lieferung per Klick. Befehl: /heirloom
+## Notes-esES: Muestra todas las reliquias de CoA, las que tienes y dónde comprar las demás, con entrega en un clic. Comando: /heirloom
+## Notes-esMX: Muestra todas las reliquias de CoA, las que tienes y dónde comprar las demás, con entrega en un clic. Comando: /heirloom
+## Notes-ruRU: Все фамильные вещи CoA: что есть, где купить остальное, доставка в один клик. Команда: /heirloom
+## Notes-itIT: Elenca tutti i cimeli di CoA, quelli che possiedi e dove comprare gli altri, con consegna in un clic. Comando: /heirloom
+## Notes-ptBR: Lista todas as heranças de CoA, as que você tem e onde comprar as outras, com entrega em um clique. Comando: /heirloom
+## Author: Strez
+## Version: 1.1-alpha
+## X-Date: 2026-12-29
+## X-Email: addons.coa.strez@gmail.com
+## X-Website: https://github.com/rfstrez-star/Heirlooms-CoA-By-Strez
+## SavedVariables: HeritageCoADB
+
+Strez.lua
+Locales.lua
+Data.lua
+Noms.lua
+Core.lua
+UI.lua
