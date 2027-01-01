@@ -9,7 +9,7 @@
 ## Notes-itIT: Elenca tutti i cimeli di CoA, quelli che possiedi e dove comprare gli altri, con consegna in un clic. Comando: /heirloom
 ## Notes-ptBR: Lista todas as heranças de CoA, as que você tem e onde comprar as outras, com entrega em um clique. Comando: /heirloom
 ## Author: Strez
-## Version: 1.1-alpha
+## Version: 1.1.1-alpha
 ## X-Date: 2026-12-29
 ## X-Email: addons.coa.strez@gmail.com
 ## X-Website: https://github.com/rfstrez-star/Heirlooms-CoA-By-Strez

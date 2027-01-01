@@ -1,4 +1,4 @@
-Équipements Héritage by Strez / Heirlooms - v1.1 Alpha
+Équipements Héritage by Strez / Heirlooms - v1.1.1 Alpha
 Addon pour Conquest of Azeroth, royaume Rexxar (client 3.3.5a)
 
 Version Alpha : signalez les erreurs et les prix faux à addons.coa.strez@gmail.com

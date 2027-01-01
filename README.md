@@ -1,6 +1,6 @@
 # Heirlooms / Équipements Héritage by Strez (CoA)
 
-> **Version Alpha (1.1).** L'addon fonctionne, mais il est encore en test : des erreurs ou des prix faux sont possibles. Merci de les signaler à [addons.coa.strez@gmail.com](mailto:addons.coa.strez@gmail.com).
+> **Version Alpha (1.1.1).** L'addon fonctionne, mais il est encore en test : des erreurs ou des prix faux sont possibles. Merci de les signaler à [addons.coa.strez@gmail.com](mailto:addons.coa.strez@gmail.com).
 
 Addon World of Warcraft pour **Conquest of Azeroth**, royaume **Rexxar** (client 3.3.5a, Interface 30300).
 
@@ -52,7 +52,7 @@ Il recense les **objets d'héritage**, montre ceux que vous avez déjà sur le c
 
 ## English
 
-> **Alpha version (1.1).** Still being tested: please report bugs and wrong prices to [addons.coa.strez@gmail.com](mailto:addons.coa.strez@gmail.com).
+> **Alpha version (1.1.1).** Still being tested: please report bugs and wrong prices to [addons.coa.strez@gmail.com](mailto:addons.coa.strez@gmail.com).
 
 **Heirlooms by Strez** lists the Conquest of Azeroth heirlooms (Rexxar realm, client 3.3.5a), shows which ones you own, delivers them in one click, and tells you where to buy the others and for how much.
 
